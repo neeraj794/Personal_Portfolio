@@ -477,6 +477,35 @@ function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  // Programmatic smooth scroll so Framer Motion's closing menu doesn't cancel mobile anchor jumps
+  const handleNavClick = (e, href, isMobile = false) => {
+    e.preventDefault();
+    if (isMobile) {
+      setMobileOpen(false);
+    }
+
+    const targetId = href.replace('#', '');
+    const element = document.getElementById(targetId);
+    if (!element) return;
+
+    const scrollToTarget = () => {
+      const navbarOffset = 80;
+      const top =
+        element.getBoundingClientRect().top + window.scrollY - navbarOffset;
+      window.scrollTo({
+        top: Math.max(0, top),
+        behavior: 'smooth'
+      });
+    };
+
+    if (isMobile) {
+      // Allow the mobile drawer close animation to finish before scrolling
+      setTimeout(scrollToTarget, 220);
+    } else {
+      scrollToTarget();
+    }
+  };
+
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
@@ -488,6 +517,7 @@ function Navbar() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         <motion.a
           href="#home"
+          onClick={(e) => handleNavClick(e, '#home', mobileOpen)}
           whileHover={{ scale: 1.03 }}
           className="text-xl sm:text-2xl font-extrabold tracking-tight text-white flex items-center gap-3"
         >
@@ -501,6 +531,7 @@ function Navbar() {
             <a
               key={link.href}
               href={link.href}
+              onClick={(e) => handleNavClick(e, link.href, false)}
               className="text-sm font-medium text-slate-300 hover:text-emerald-400 transition-colors relative group"
             >
               {link.label}
@@ -509,6 +540,7 @@ function Navbar() {
           ))}
           <motion.a
             href="#contact"
+            onClick={(e) => handleNavClick(e, '#contact', false)}
             whileHover={{ scale: 1.05, y: -1 }}
             whileTap={{ scale: 0.96 }}
             className="px-5 py-2.5 rounded-xl font-semibold text-sm text-white bg-gradient-to-r from-emerald-500 to-teal-600 shadow-md shadow-emerald-500/25 hover:shadow-emerald-500/40 transition-shadow"
@@ -519,6 +551,7 @@ function Navbar() {
 
         {/* Mobile Menu Toggle */}
         <button
+          type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-label="Toggle Menu"
           className="lg:hidden p-2.5 rounded-xl text-slate-200 hover:text-emerald-400 hover:bg-white/5 transition-colors"
@@ -545,7 +578,7 @@ function Navbar() {
                   initial={{ opacity: 0, y: -8 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: idx * 0.04 }}
-                  onClick={() => setMobileOpen(false)}
+                  onClick={(e) => handleNavClick(e, link.href, true)}
                   className="w-full text-center py-2 text-base font-medium text-slate-300 hover:text-emerald-400 transition-colors"
                 >
                   {link.label}
@@ -553,7 +586,7 @@ function Navbar() {
               ))}
               <a
                 href="#contact"
-                onClick={() => setMobileOpen(false)}
+                onClick={(e) => handleNavClick(e, '#contact', true)}
                 className="w-full max-w-xs text-center mt-2 px-6 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-emerald-500 to-teal-600 shadow-lg shadow-emerald-500/25"
               >
                 Contact Me
