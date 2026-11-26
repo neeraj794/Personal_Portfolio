@@ -1,16 +1,64 @@
-# React + Vite
+Neeraj Kumar D — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, animated personal portfolio website built with React, Vite, Tailwind CSS, and Framer Motion. Designed with a custom Obsidian, Bioluminescent Emerald & Warm Gold glassmorphism theme to showcase full-stack engineering, AI/ML, and AWS cloud projects.
 
-Currently, two official plugins are available:
+🔗 Live Demo: https://personal-portfolio-eight-chi-41.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+✨ Features
 
-## React Compiler
+Interactive Animations: Smooth Framer Motion scroll reveals, spring-based scroll progress bar, cycling hero roles, and a cursor-following ambient spotlight.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Custom Branding: Personalized NK monogram SVG logo used as both the navbar brand mark and browser favicon.
 
-## Expanding the ESLint configuration
+Filterable Project Showcase: Filter projects by domain (All, Python & Django, React & Frontend, AI / ML) with animated layout transitions and detailed case study modals.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Experience & Credentials: Timeline view of full-stack training, education history, downloadable resume PDF, and viewable certification credentials.
+
+One-Click Contact Copy: Click-to-copy email and phone pills alongside direct social links.
+
+Fully Responsive: Optimized for desktop, tablet, and mobile devices with an animated mobile navigation drawer.
+
+🛠️ Tech Stack
+
+Frontend: React.js, JavaScript (ES6+)
+
+Styling: Tailwind CSS (v4)
+
+Animations: Framer Motion
+
+Icons: Lucide React & Custom Inline SVGs
+
+Build Tool: Vite
+
+Deployment: Vercel
+
+🚀 Run Locally
+
+Clone the repository
+
+git clone https://github.com/neeraj794/YOUR_REPO_NAME.git
+cd YOUR_REPO_NAME
+
+
+Install dependencies
+
+npm install
+
+
+Start the development server
+
+npm run dev
+
+
+Build for production
+
+npm run build
+
+
+📬 Contact
+
+LinkedIn: linkedin.com/in/neerajkumard887
+
+GitHub: github.com/neeraj794
+
+Email: neerajkumard887@gmail.com
