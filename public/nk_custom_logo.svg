@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <!-- Obsidian background gradient -->
+    <linearGradient id="nk-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f1714" />
+      <stop offset="100%" stop-color="#050807" />
+    </linearGradient>
+
+    <!-- Emerald to Warm Gold border gradient -->
+    <linearGradient id="nk-border" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="55%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+
+    <!-- N letter gradient (White to Emerald) -->
+    <linearGradient id="nk-n" x1="15" y1="20" x2="29" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#6ee7b7" />
+    </linearGradient>
+
+    <!-- K letter gradient (Emerald to Warm Gold) -->
+    <linearGradient id="nk-k" x1="37" y1="20" x2="49" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Badge Base -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#nk-bg)" stroke="url(#nk-border)" stroke-width="2.5" />
+
+  <!-- Subtle Inner Glow Ring -->
+  <rect x="6" y="6" width="52" height="52" rx="12" stroke="#10b981" stroke-opacity="0.18" stroke-width="1" />
+
+  <!-- Letter N -->
+  <path
+    d="M15 44V20L29 44V20"
+    stroke="url(#nk-n)"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Letter K -->
+  <path
+    d="M37 20V44M49 20L38 32L49 44"
+    stroke="url(#nk-k)"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Accent Spark Dot -->
+  <circle cx="51" cy="13" r="2.5" fill="#fbbf24" />
+</svg>
