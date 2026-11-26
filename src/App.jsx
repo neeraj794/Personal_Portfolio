@@ -272,7 +272,7 @@ const PROJECTS = [
     highlight: 'React SPA',
     desc: 'Developed a responsive e-commerce single-page application using React Router and cart state management integrated with RESTful JSON Server endpoints.',
     tags: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'JSON Server'],
-    githubLink: 'https://github.com/neeraj794',
+    githubLink: 'https://github.com/neeraj794/cartify',
     features: [
       'Responsive single-page application architecture powered by react-router-dom.',
       'Dynamic product listing, category filtering, and interactive shopping cart state management.',
@@ -290,7 +290,7 @@ const PROJECTS = [
     highlight: '0% Double-Booking',
     desc: 'Architected a full-stack booking platform with user registration, slot scheduling, session authentication, and an admin dashboard.',
     tags: ['Python', 'Django', 'SQLite', 'HTML5', 'CSS3', 'JavaScript'],
-    githubLink: 'https://github.com/neeraj794',
+    githubLink: 'https://github.com/neeraj794/Conventional-Hall-Web-App',
     features: [
       'Full-stack hall booking system with user registration and real-time slot scheduling.',
       'Dedicated Admin Dashboard for managing bookings, approvals, and hall schedules.',
@@ -308,8 +308,8 @@ const PROJECTS = [
     highlight: 'Live on Vercel',
     desc: 'Designed a responsive dark-mode developer portfolio with interactive project showcases, downloadable resume PDFs, and automated CI/CD deployment.',
     tags: ['Vite', 'React.js', 'HTML5', 'CSS3', 'GitHub', 'Vercel'],
-    githubLink: 'https://github.com/neeraj794',
-    liveLink: 'https://my-portfolio-opal-five-90.vercel.app/',
+    githubLink: 'https://github.com/neeraj794/Personal_Portfolio',
+    liveLink: 'https://personal-portfolio-eight-chi-41.vercel.app/',
     features: [
       'Modern dark-mode glassmorphism UI with smooth Framer Motion micro-interactions.',
       'Interactive project case study modals and category filtering.',
